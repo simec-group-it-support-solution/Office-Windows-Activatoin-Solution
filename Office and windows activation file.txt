@@ -1,0 +1,6 @@
+Windows and Office Activation Problem Solution 
+
+Step-1: Go to powershell with run with adminstrator
+Step-2: Copy irm https://get.activated.win | iex
+Step-3: Enter
+Step-4: Follow next Instruction
